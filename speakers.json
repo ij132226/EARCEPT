@@ -1,0 +1,104 @@
+{
+  "_help": [
+    "Angles head ke frame mein hain (SOFA convention): az 0 = saamne, +90 = baayein, 180 = peeche, -90 (270) = daayein.",
+    "el: 0 = kaan ki height, +90 = seedha upar, -90 = seedha neeche.",
+    "ch = XMOS ka output channel number, 1 se 8 (VOUT1 se VOUT8). tone8.py se pata karo kaunsa ch kaunse driver mein bajta hai.",
+    "ear = L ya R (driver kis kaan ke cup mein hai). gain_db = calibration. delay_ms = calibration. polarity = 1 ya -1 (driver ulta juda ho to -1).",
+    "Neeche ke angles PLACEHOLDER hain. Apne asli driver placement ke hisaab se badlo.",
+    "n_out = XMOS ke kitne output channel kholne hain (firmware ke 8 channel ke liye 8 hi rakho).",
+    "enabled: false = ye speaker abhi nahi laga ya kharab hai. Naya speaker lagne par true karo."
+  ],
+  "fs": 48000,
+  "swap_lr": false,
+  "speakers": [
+    {
+      "name": "L_front_up",
+      "ch": 1,
+      "ear": "L",
+      "az": 60,
+      "el": 30,
+      "gain_db": 0,
+      "delay_ms": 0,
+      "polarity": 1,
+      "enabled": true
+    },
+    {
+      "name": "L_back_up",
+      "ch": 2,
+      "ear": "L",
+      "az": 120,
+      "el": 30,
+      "gain_db": 0,
+      "delay_ms": 0,
+      "polarity": 1,
+      "enabled": true
+    },
+    {
+      "name": "L_front_down",
+      "ch": 3,
+      "ear": "L",
+      "az": 60,
+      "el": -30,
+      "gain_db": 0,
+      "delay_ms": 0,
+      "polarity": 1,
+      "enabled": true
+    },
+    {
+      "name": "L_back_down",
+      "ch": 4,
+      "ear": "L",
+      "az": 120,
+      "el": -30,
+      "gain_db": 0,
+      "delay_ms": 0,
+      "polarity": 1,
+      "enabled": true
+    },
+    {
+      "name": "R_front_up",
+      "ch": 5,
+      "ear": "R",
+      "az": -60,
+      "el": 30,
+      "gain_db": 0,
+      "delay_ms": 0,
+      "polarity": 1,
+      "enabled": true
+    },
+    {
+      "name": "R_back_up",
+      "ch": 6,
+      "ear": "R",
+      "az": -120,
+      "el": 30,
+      "gain_db": 0,
+      "delay_ms": 0,
+      "polarity": 1,
+      "enabled": true
+    },
+    {
+      "name": "R_front_down",
+      "ch": 7,
+      "ear": "R",
+      "az": -60,
+      "el": -30,
+      "gain_db": 0,
+      "delay_ms": 0,
+      "polarity": 1,
+      "enabled": true
+    },
+    {
+      "name": "R_back_down",
+      "ch": 8,
+      "ear": "R",
+      "az": -120,
+      "el": -30,
+      "gain_db": 0,
+      "delay_ms": 0,
+      "polarity": 1,
+      "enabled": true
+    }
+  ],
+  "n_out": 8
+}
